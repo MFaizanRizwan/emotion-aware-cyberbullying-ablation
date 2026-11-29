@@ -1,0 +1,18 @@
+Metric,Ours,Reported in paper
+Internal accuracy,0.9786,0.9949
+Internal macro-F1,0.9767,0.9941
+Internal accuracy 95% CI,"[0.9765, 0.9805]","[0.9932, 0.9961]"
+Internal macro-F1 95% CI,"[0.9743, 0.9787]","[0.9928, 0.9953]"
+5-fold CV accuracy,0.9764 +/- 0.0018,0.9946 +/- 0.0003
+5-fold CV macro-F1,0.9744 +/- 0.0019,0.9939 +/- 0.0003
+No-emotion macro-F1,0.9762,0.965
+External accuracy (4 classes),0.8451,0.9591
+External macro-F1 (4 classes),0.8434,0.9412
+"External accuracy, posts unseen in training",0.8132,-
+[Extension] External accuracy + prior correction (no labels),0.8448,-
+[Extension] External macro-F1 + prior correction (no labels),0.8427,-
+"[Extension] Locked external split: paper method, no adaptation",0.7912,-
+[Extension] Locked external split: paper method + prior correction (Sec. 20),0.7951,-
+[Extension] Locked external split: adapted with 500 external labels,0.8276,-
+[Extension] Locked external split: adapted with 2000 external labels,0.8767,-
+[Extension] Locked external split: adapted with 10819 external labels,0.9147,-

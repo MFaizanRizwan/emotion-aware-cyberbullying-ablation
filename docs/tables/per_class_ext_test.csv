@@ -1,0 +1,13 @@
+model,class,precision,recall,f1
+RoBERTa FT (raw),not_cyberbullying,0.7013,0.8601,0.7726
+RoBERTa FT (raw),ethnicity,0.9583,0.8953,0.9257
+RoBERTa FT (raw),gender,0.9232,0.6272,0.7469
+RoBERTa FT (raw),religion,0.8537,0.9918,0.9176
+RoBERTa FT (calibrated),not_cyberbullying,0.7395,0.8283,0.7814
+RoBERTa FT (calibrated),ethnicity,0.9473,0.9158,0.9313
+RoBERTa FT (calibrated),gender,0.8764,0.6992,0.7778
+RoBERTa FT (calibrated),religion,0.8845,0.9874,0.9331
+Proposed ensemble (calibrated),not_cyberbullying,0.7725,0.8285,0.7995
+Proposed ensemble (calibrated),ethnicity,0.9455,0.9016,0.923
+Proposed ensemble (calibrated),gender,0.8767,0.7683,0.8189
+Proposed ensemble (calibrated),religion,0.897,0.9849,0.9389

@@ -1,0 +1,145 @@
+proposed,reference,metric,mean_diff,wins,t_p
+ensemble [raw],Base V1 [calib],ext_acc,-0.007568316332955538,1,0.062909377792902
+ensemble [raw],Base V1 [calib],ext_acc_unseen,-0.00972655080620637,1,0.053465611512728904
+ensemble [raw],Base V1 [calib],ext_macro_f1,-0.008370932515368645,1,0.055374192143773385
+ensemble [raw],Base V1 [calib],int_test_acc,0.0021304260852170074,5,0.023341380335380284
+ensemble [raw],Base V1 [raw],ext_acc,0.0004911220249339098,2,0.8545360267143723
+ensemble [raw],Base V1 [raw],ext_acc_unseen,0.00027414903819900083,2,0.9330077471966705
+ensemble [raw],Base V1 [raw],ext_macro_f1,0.00032774989464321445,2,0.9077419192535822
+ensemble [raw],Base V1 [raw],int_test_acc,0.0008201640328065584,5,6.00580617026784e-05
+ensemble [raw],HateRoBERTa V3 (proposed encoder) [calib],ext_acc,-0.02221382697393275,0,0.004232592551823007
+ensemble [raw],HateRoBERTa V3 (proposed encoder) [calib],ext_acc_unseen,-0.028826894169335548,0,0.0025473249446044234
+ensemble [raw],HateRoBERTa V3 (proposed encoder) [calib],ext_macro_f1,-0.023824341465964037,0,0.003870636014365746
+ensemble [raw],HateRoBERTa V3 (proposed encoder) [calib],int_test_acc,0.004130826165233037,5,0.019859234106109055
+ensemble [raw],HateRoBERTa V3 (proposed encoder) [raw],ext_acc,-0.008676489107165342,2,0.2992806134097952
+ensemble [raw],HateRoBERTa V3 (proposed encoder) [raw],ext_acc_unseen,-0.011882181744340525,1,0.2555460332134914
+ensemble [raw],HateRoBERTa V3 (proposed encoder) [raw],ext_macro_f1,-0.009130551879393555,1,0.31946814622669933
+ensemble [raw],HateRoBERTa V3 (proposed encoder) [raw],int_test_acc,0.003100620124024811,5,0.004474220690800231
+ensemble [raw],HateRoBERTa alone [calib],ext_acc,-0.02503463039919409,0,0.010809787784965191
+ensemble [raw],HateRoBERTa alone [calib],ext_acc_unseen,-0.03219910165966824,0,0.008940654373690828
+ensemble [raw],HateRoBERTa alone [calib],ext_macro_f1,-0.02663878228471055,0,0.010438554724864183
+ensemble [raw],HateRoBERTa alone [calib],int_test_acc,0.007611522304460871,5,0.000835090448814254
+ensemble [raw],HateRoBERTa alone [raw],ext_acc,-0.0047223271628258345,2,0.5631280287324093
+ensemble [raw],HateRoBERTa alone [raw],ext_acc_unseen,-0.0067123236940294095,2,0.5059394221168728
+ensemble [raw],HateRoBERTa alone [raw],ext_macro_f1,-0.00476845685533347,2,0.5857736440723249
+ensemble [raw],HateRoBERTa alone [raw],int_test_acc,0.002600520104020809,5,0.0006737526310205119
+ensemble [raw],RoBERTa FT [calib],ext_acc,-0.013335851907820162,0,0.0020577753457188762
+ensemble [raw],RoBERTa FT [calib],ext_acc_unseen,-0.016703687559631232,0,0.0018997872653041046
+ensemble [raw],RoBERTa FT [calib],ext_macro_f1,-0.014027016095500522,0,0.0023863982670250653
+ensemble [raw],RoBERTa FT [calib],int_test_acc,0.005351070214042797,5,0.0033920946092659597
+ensemble [raw],RoBERTa FT [raw],ext_acc,0.0008437224530915444,2,0.5730212193808979
+ensemble [raw],RoBERTa FT [raw],ext_acc_unseen,0.0011768533799602742,2,0.5177282662541689
+ensemble [raw],RoBERTa FT [raw],ext_macro_f1,0.0010479299005790698,2,0.522577871696558
+ensemble [raw],RoBERTa FT [raw],int_test_acc,0.000710142028405647,5,0.0014790821078294301
+ensemble [raw],TF-IDF+BERT+XGBoost [calib],ext_acc,-0.009495025815388502,1,0.07933808070066448
+ensemble [raw],TF-IDF+BERT+XGBoost [calib],ext_acc_unseen,-0.021559872332137207,0,0.011635999510773102
+ensemble [raw],TF-IDF+BERT+XGBoost [calib],ext_macro_f1,-0.011176871098434526,1,0.06411192491532165
+ensemble [raw],TF-IDF+BERT+XGBoost [calib],int_test_acc,0.03245649129825965,5,2.4863226583268414e-07
+ensemble [raw],TF-IDF+BERT+XGBoost [raw],ext_acc,-0.001901523737564559,1,0.6408612523102117
+ensemble [raw],TF-IDF+BERT+XGBoost [raw],ext_acc_unseen,-0.0014314191454380288,2,0.7749817712567032
+ensemble [raw],TF-IDF+BERT+XGBoost [raw],ext_macro_f1,-0.002832046407073929,1,0.5317247431559882
+ensemble [raw],TF-IDF+BERT+XGBoost [raw],int_test_acc,0.009141828365673121,5,1.9814878706161756e-06
+ensemble [raw],TF-IDF+SVM [calib],ext_acc,-0.0007933509633547331,3,0.849110544590718
+ensemble [raw],TF-IDF+SVM [calib],ext_acc_unseen,-0.006317942792961162,1,0.2538501913224575
+ensemble [raw],TF-IDF+SVM [calib],ext_macro_f1,-0.002716199143835851,2,0.5610867482310252
+ensemble [raw],TF-IDF+SVM [calib],int_test_acc,0.025655131026205202,5,1.1642443641253946e-05
+ensemble [raw],TF-IDF+SVM [raw],ext_acc,0.003526004281576611,4,0.4204840291272301
+ensemble [raw],TF-IDF+SVM [raw],ext_acc_unseen,0.0034107936059194046,4,0.5220168506398113
+ensemble [raw],TF-IDF+SVM [raw],ext_macro_f1,0.0035409558003108633,4,0.45245758108210915
+ensemble [raw],TF-IDF+SVM [raw],int_test_acc,0.015843168633726746,5,6.6887095527114254e-06
+ensemble [raw],control: HateRoBERTa alone + RoBERTa FT [calib],ext_acc,-0.03498299962221383,0,0.0016433355659258757
+ensemble [raw],control: HateRoBERTa alone + RoBERTa FT [calib],ext_acc_unseen,-0.0440915638359578,0,0.0013926828621450896
+ensemble [raw],control: HateRoBERTa alone + RoBERTa FT [calib],ext_macro_f1,-0.036877945764344576,0,0.001551330696234108
+ensemble [raw],control: HateRoBERTa alone + RoBERTa FT [calib],int_test_acc,0.007321464292858559,5,0.0008496969557973511
+ensemble [raw],control: HateRoBERTa alone + RoBERTa FT [raw],ext_acc,8.815010703941973e-05,2,0.9701056845962412
+ensemble [raw],control: HateRoBERTa alone + RoBERTa FT [raw],ext_acc_unseen,-2.4210353783971073e-06,2,0.9993249544037373
+ensemble [raw],control: HateRoBERTa alone + RoBERTa FT [raw],ext_macro_f1,0.00022807539109894747,2,0.9289400800171307
+ensemble [raw],control: HateRoBERTa alone + RoBERTa FT [raw],int_test_acc,-0.0005701140228045575,0,0.015270021991340092
+ensemble [raw],control: RoBERTa FT + Base V1 [calib],ext_acc,-0.0070268228182848395,1,0.038461518554515496
+ensemble [raw],control: RoBERTa FT + Base V1 [calib],ext_acc_unseen,-0.008747935126620443,1,0.03607068811663388
+ensemble [raw],control: RoBERTa FT + Base V1 [calib],ext_macro_f1,-0.0076222410725449215,1,0.03735288571900956
+ensemble [raw],control: RoBERTa FT + Base V1 [calib],int_test_acc,0.001400280056011205,5,0.010431958952487181
+ensemble [raw],control: RoBERTa FT + Base V1 [raw],ext_acc,0.00105780128447297,3,0.5031407375778737
+ensemble [raw],control: RoBERTa FT + Base V1 [raw],ext_acc_unseen,0.001359360501737439,3,0.47952539199800404
+ensemble [raw],control: RoBERTa FT + Base V1 [raw],ext_macro_f1,0.0011975430582065849,3,0.4808065895193193
+ensemble [raw],control: RoBERTa FT + Base V1 [raw],int_test_acc,0.0006801360272054469,5,0.007781866655319102
+ensemble [raw],control: RoBERTa FT + XGBoost [calib],ext_acc,-0.011648407001637074,0,0.03266247129760454
+ensemble [raw],control: RoBERTa FT + XGBoost [calib],ext_acc_unseen,-0.024792781657664832,0,0.007445731251840398
+ensemble [raw],control: RoBERTa FT + XGBoost [calib],ext_macro_f1,-0.013295897429509517,0,0.03034932475271646
+ensemble [raw],control: RoBERTa FT + XGBoost [calib],int_test_acc,0.0280856171234247,5,1.3315088932330499e-08
+ensemble [raw],control: RoBERTa FT + XGBoost [raw],ext_acc,-7.555723460521691e-05,2,0.9604844887038108
+ensemble [raw],control: RoBERTa FT + XGBoost [raw],ext_acc_unseen,0.00015243894622962717,2,0.9344210973977358
+ensemble [raw],control: RoBERTa FT + XGBoost [raw],ext_macro_f1,8.335643295409589e-06,2,0.9960089351492504
+ensemble [raw],control: RoBERTa FT + XGBoost [raw],int_test_acc,-0.00011002200440088928,1,0.30721278176012007
+ensemble [calib],Base V1 [calib],ext_acc,0.018952273013474397,5,0.005158206599753475
+ensemble [calib],Base V1 [calib],ext_acc_unseen,0.023621689910841147,5,0.003192105565566846
+ensemble [calib],Base V1 [calib],ext_macro_f1,0.019791442439994755,5,0.0046702334857969124
+ensemble [calib],Base V1 [calib],int_test_acc,-0.001220244048809782,1,0.3429689152379085
+ensemble [calib],Base V1 [raw],ext_acc,0.027011711371363843,5,0.0011740686552204743
+ensemble [calib],Base V1 [raw],ext_acc_unseen,0.03362238975524652,5,0.0007721405365848869
+ensemble [calib],Base V1 [raw],ext_macro_f1,0.028490124850006616,5,0.0010772965245865811
+ensemble [calib],Base V1 [raw],int_test_acc,-0.002530506101220231,1,0.09835899307848854
+ensemble [calib],HateRoBERTa V3 (proposed encoder) [calib],ext_acc,0.004306762372497186,3,0.25111795598026415
+ensemble [calib],HateRoBERTa V3 (proposed encoder) [calib],ext_acc_unseen,0.0045213465477119685,3,0.3297117401104989
+ensemble [calib],HateRoBERTa V3 (proposed encoder) [calib],ext_macro_f1,0.004338033489399362,3,0.26084042487414977
+ensemble [calib],HateRoBERTa V3 (proposed encoder) [calib],int_test_acc,0.0007801560312062472,5,0.03651448878977539
+ensemble [calib],HateRoBERTa V3 (proposed encoder) [raw],ext_acc,0.017844100239264592,5,0.06008242910534811
+ensemble [calib],HateRoBERTa V3 (proposed encoder) [raw],ext_acc_unseen,0.02146605897270699,5,0.07544850400747215
+ensemble [calib],HateRoBERTa V3 (proposed encoder) [raw],ext_macro_f1,0.019031823075969845,5,0.06918955757846026
+ensemble [calib],HateRoBERTa V3 (proposed encoder) [raw],int_test_acc,-0.00025005001000197866,3,0.7315848102538057
+ensemble [calib],HateRoBERTa alone [calib],ext_acc,0.0014859589472358437,2,0.7802885482556965
+ensemble [calib],HateRoBERTa alone [calib],ext_acc_unseen,0.0011491390573792782,2,0.8723744038428817
+ensemble [calib],HateRoBERTa alone [calib],ext_macro_f1,0.0015235926706528512,2,0.7879508143206184
+ensemble [calib],HateRoBERTa alone [calib],int_test_acc,0.004260852170434082,5,0.08060665238666083
+ensemble [calib],HateRoBERTa alone [raw],ext_acc,0.0217982621836041,5,0.038652886794018605
+ensemble [calib],HateRoBERTa alone [raw],ext_acc_unseen,0.026635917023018107,5,0.04776800014706544
+ensemble [calib],HateRoBERTa alone [raw],ext_macro_f1,0.023393918100029932,5,0.040158443504038084
+ensemble [calib],HateRoBERTa alone [raw],int_test_acc,-0.0007501500300059804,2,0.5520777341891123
+ensemble [calib],RoBERTa FT [calib],ext_acc,0.013184737438609772,5,0.0020634333416894254
+ensemble [calib],RoBERTa FT [calib],ext_acc_unseen,0.016644553157416288,5,0.0005947221339753201
+ensemble [calib],RoBERTa FT [calib],ext_macro_f1,0.01413535885986288,5,0.0018637868255099784
+ensemble [calib],RoBERTa FT [calib],int_test_acc,0.002000400080016007,4,0.09585048411149216
+ensemble [calib],RoBERTa FT [raw],ext_acc,0.02736431179952148,5,7.108543519063687e-05
+ensemble [calib],RoBERTa FT [raw],ext_acc_unseen,0.03452509409700779,5,2.519941181913853e-05
+ensemble [calib],RoBERTa FT [raw],ext_macro_f1,0.02921030485594247,5,4.549581788819889e-05
+ensemble [calib],RoBERTa FT [raw],int_test_acc,-0.0026405281056211425,1,0.07901939356480316
+ensemble [calib],TF-IDF+BERT+XGBoost [calib],ext_acc,0.017025563531041434,5,0.010116876366532877
+ensemble [calib],TF-IDF+BERT+XGBoost [calib],ext_acc_unseen,0.011788368384910309,5,0.05840632384325384
+ensemble [calib],TF-IDF+BERT+XGBoost [calib],ext_macro_f1,0.016985503856928874,5,0.011048960763170378
+ensemble [calib],TF-IDF+BERT+XGBoost [calib],int_test_acc,0.02910582116423286,5,8.665292227322059e-06
+ensemble [calib],TF-IDF+BERT+XGBoost [raw],ext_acc,0.024619065608865377,5,0.0017277321204101418
+ensemble [calib],TF-IDF+BERT+XGBoost [raw],ext_acc_unseen,0.03191682157160949,5,0.0014973113598651243
+ensemble [calib],TF-IDF+BERT+XGBoost [raw],ext_macro_f1,0.025330328548289472,5,0.0017631597799883162
+ensemble [calib],TF-IDF+BERT+XGBoost [raw],int_test_acc,0.005791158231646332,5,0.00711741570904931
+ensemble [calib],TF-IDF+SVM [calib],ext_acc,0.025727238383075203,5,0.0017854057842516527
+ensemble [calib],TF-IDF+SVM [calib],ext_acc_unseen,0.027030297924086354,5,0.0034090667454934062
+ensemble [calib],TF-IDF+SVM [calib],ext_macro_f1,0.025446175811527548,5,0.0021576683244006064
+ensemble [calib],TF-IDF+SVM [calib],int_test_acc,0.022304460892178413,5,2.2098101317548722e-05
+ensemble [calib],TF-IDF+SVM [raw],ext_acc,0.030046593628006546,5,0.0008588788866564272
+ensemble [calib],TF-IDF+SVM [raw],ext_acc_unseen,0.03675903432296692,5,0.000990242298625475
+ensemble [calib],TF-IDF+SVM [raw],ext_macro_f1,0.03170333075567426,5,0.0007836747355674462
+ensemble [calib],TF-IDF+SVM [raw],int_test_acc,0.012492498499699956,5,0.00013677391984204783
+ensemble [calib],control: HateRoBERTa alone + RoBERTa FT [calib],ext_acc,-0.008462410275783894,1,0.09192353077732712
+ensemble [calib],control: HateRoBERTa alone + RoBERTa FT [calib],ext_acc_unseen,-0.010743323118910287,1,0.1057730912661935
+ensemble [calib],control: HateRoBERTa alone + RoBERTa FT [calib],ext_macro_f1,-0.008715570808981176,1,0.09745496230166875
+ensemble [calib],control: HateRoBERTa alone + RoBERTa FT [calib],int_test_acc,0.0039707941588317695,5,0.05155084681750494
+ensemble [calib],control: HateRoBERTa alone + RoBERTa FT [raw],ext_acc,0.026608739453469355,5,0.000520208521278819
+ensemble [calib],control: HateRoBERTa alone + RoBERTa FT [raw],ext_acc_unseen,0.03334581968166912,5,0.0008164684476019886
+ensemble [calib],control: HateRoBERTa alone + RoBERTa FT [raw],ext_macro_f1,0.02839045034646235,5,0.0005556411996036083
+ensemble [calib],control: HateRoBERTa alone + RoBERTa FT [raw],int_test_acc,-0.0039207841568313475,0,0.0201233607154507
+ensemble [calib],control: RoBERTa FT + Base V1 [calib],ext_acc,0.019493766528145096,5,0.0018422305888362283
+ensemble [calib],control: RoBERTa FT + Base V1 [calib],ext_acc_unseen,0.024600305590427075,5,0.0009628384105927042
+ensemble [calib],control: RoBERTa FT + Base V1 [calib],ext_macro_f1,0.02054013388281848,5,0.0016307470789066567
+ensemble [calib],control: RoBERTa FT + Base V1 [calib],int_test_acc,-0.0019503900780155846,1,0.1302288129831196
+ensemble [calib],control: RoBERTa FT + Base V1 [raw],ext_acc,0.027578390630902904,5,0.00013396788878254637
+ensemble [calib],control: RoBERTa FT + Base V1 [raw],ext_acc_unseen,0.03470760121878495,5,5.7622111030344795e-05
+ensemble [calib],control: RoBERTa FT + Base V1 [raw],ext_macro_f1,0.029359918013569984,5,9.553560214065347e-05
+ensemble [calib],control: RoBERTa FT + Base V1 [raw],int_test_acc,-0.002670534106821343,1,0.07275259812274831
+ensemble [calib],control: RoBERTa FT + XGBoost [calib],ext_acc,0.014872182344792862,5,0.007043302599379182
+ensemble [calib],control: RoBERTa FT + XGBoost [calib],ext_acc_unseen,0.008555459059382686,4,0.09834007880584665
+ensemble [calib],control: RoBERTa FT + XGBoost [calib],ext_macro_f1,0.014866477525853882,5,0.008762199617712088
+ensemble [calib],control: RoBERTa FT + XGBoost [calib],int_test_acc,0.02473494698939791,5,2.4733391076488533e-05
+ensemble [calib],control: RoBERTa FT + XGBoost [raw],ext_acc,0.026445032111824716,5,0.000131995348601118
+ensemble [calib],control: RoBERTa FT + XGBoost [raw],ext_acc_unseen,0.03350067966327715,5,6.721005329652109e-05
+ensemble [calib],control: RoBERTa FT + XGBoost [raw],ext_macro_f1,0.02817071059865881,5,9.36892809966476e-05
+ensemble [calib],control: RoBERTa FT + XGBoost [raw],int_test_acc,-0.003460692138427679,0,0.03252557638552742
