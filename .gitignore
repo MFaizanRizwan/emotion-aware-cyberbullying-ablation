@@ -1,0 +1,15 @@
+# data and heavy outputs (re-creatable, see README)
+data/
+outputs/
+*.npy
+*.npz
+*.pt
+*.joblib
+*.parquet
+
+# environments / caches
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+kaggle.json
+kaggle/ablation/__pycache__/

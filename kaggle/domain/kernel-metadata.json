@@ -1,0 +1,18 @@
+{
+  "id": "muhammadfaizanrizwan/hate-encoder-cyberbullying",
+  "title": "hate-encoder-cyberbullying",
+  "code_file": "domain_encoder.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "dataset_sources": [],
+  "competition_sources": [],
+  "kernel_sources": [
+    "muhammadfaizanrizwan/reproduce-musembi2026",
+    "muhammadfaizanrizwan/emotion-aware-ablation"
+  ],
+  "model_sources": []
+}
