@@ -1,0 +1,13 @@
+,,not_cyberbullying,ethnicity,gender,religion
+RoBERTa FT (raw),not_cyberbullying,16888,131,774,1842
+RoBERTa FT (raw),ethnicity,1573,17812,242,268
+RoBERTa FT (raw),gender,5498,626,12471,1290
+RoBERTa FT (raw),religion,123,19,21,19832
+RoBERTa FT (calibrated),not_cyberbullying,16263,286,1447,1639
+RoBERTa FT (calibrated),ethnicity,1082,18219,406,188
+RoBERTa FT (calibrated),gender,4552,678,13903,752
+RoBERTa FT (calibrated),religion,94,50,107,19744
+Proposed ensemble (calibrated),not_cyberbullying,16267,267,1607,1494
+Proposed ensemble (calibrated),ethnicity,1345,17937,408,205
+Proposed ensemble (calibrated),gender,3323,721,15278,563
+Proposed ensemble (calibrated),religion,122,45,134,19694

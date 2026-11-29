@@ -80,8 +80,8 @@ SEEN = {
 }
 
 # Precompute TF-IDF on ext-dev (fitted once on ext-dev text only; zero ext-test leakage)
-vw_full = TfidfVectorizer(ngram_range=(1, 2), min_df=2, max_features=50_000, sublinear_tf=True).fit(TEXTS[DEV])
-vc_full = TfidfVectorizer(analyzer="char_wb", ngram_range=(3, 5), min_df=3, max_features=50_000, sublinear_tf=True).fit(TEXTS[DEV])
+vw_full = TfidfVectorizer(ngram_range=(1, 2), min_df=2, max_features=20_000, sublinear_tf=True).fit(TEXTS[DEV])
+vc_full = TfidfVectorizer(analyzer="char_wb", ngram_range=(3, 5), min_df=3, max_features=20_000, sublinear_tf=True).fit(TEXTS[DEV])
 X_TXT_DEV = hstack([vw_full.transform(TEXTS[DEV]), vc_full.transform(TEXTS[DEV])]).tocsr()
 X_TXT_TEST = hstack([vw_full.transform(TEXTS[TEST]), vc_full.transform(TEXTS[TEST])]).tocsr()
 
@@ -143,7 +143,7 @@ def eval_row(track, model, seed, pipe, pred_test, y_test, pred1_test, seen_test,
 
 
 # Target-only control (independent of Stage 1, same for all models)
-target_clf = LogisticRegression(C=1.0, max_iter=500).fit(X_TARGET_DEV, Y4[DEV])
+target_clf = LogisticRegression(C=1.0, max_iter=60, tol=5e-3).fit(X_TARGET_DEV, Y4[DEV])
 pred_target_test = target_clf.predict(X_TARGET_TEST)
 
 rows = []
@@ -191,34 +191,34 @@ for track, pdir, model in MODELS:
 
         y_err_dev = (pred1_dev != y_dev).astype(int)
         for tr_i, va_i in skf.split(DEV, y_dev):
-            det_cv = LogisticRegression(C=0.5, max_iter=500, class_weight="balanced").fit(X_dev[tr_i], y_err_dev[tr_i])
+            det_cv = LogisticRegression(C=0.5, solver="liblinear", max_iter=60, tol=5e-3, class_weight="balanced").fit(X_dev[tr_i], y_err_dev[tr_i])
             oof_err_prob[va_i] = det_cv.predict_proba(X_dev[va_i])[:, 1]
 
             err_tr = y_err_dev[tr_i] == 1
-            spec_cv = LogisticRegression(C=1.0, max_iter=500).fit(X_dev[tr_i][err_tr], y_dev[tr_i][err_tr])
+            spec_cv = LogisticRegression(C=1.0, max_iter=60, tol=5e-3).fit(X_dev[tr_i][err_tr], y_dev[tr_i][err_tr])
             oof_spec_pred[va_i] = spec_cv.predict(X_dev[va_i])
 
             w_tr = np.where(err_tr, 3.0, 1.0)
-            w_cv = LogisticRegression(C=1.0, max_iter=500).fit(X_dev[tr_i], y_dev[tr_i], sample_weight=w_tr)
+            w_cv = LogisticRegression(C=1.0, max_iter=60, tol=5e-3).fit(X_dev[tr_i], y_dev[tr_i], sample_weight=w_tr)
             oof_w_pred[va_i] = w_cv.predict(X_dev[va_i])
 
         tau_spec = tune_tau(y_dev, pred1_dev, oof_err_prob, oof_spec_pred, np.linspace(0.30, 0.90, 25))
         tau_w = tune_tau(y_dev, pred1_dev, oof_err_prob, oof_w_pred, np.r_[0.0, np.linspace(0.25, 0.85, 25)])
 
         # Fit final Stage-2 models on full ext-dev and evaluate on ext-test
-        det_full = LogisticRegression(C=0.5, max_iter=500, class_weight="balanced").fit(X_dev, y_err_dev)
+        det_full = LogisticRegression(C=0.5, solver="liblinear", max_iter=60, tol=5e-3, class_weight="balanced").fit(X_dev, y_err_dev)
         err_prob_test = det_full.predict_proba(X_test)[:, 1]
         det_auc = float(roc_auc_score((pred1_test != y_test).astype(int), err_prob_test))
 
         err_full = y_err_dev == 1
-        spec_full = LogisticRegression(C=1.0, max_iter=500).fit(X_dev[err_full], y_dev[err_full])
+        spec_full = LogisticRegression(C=1.0, max_iter=60, tol=5e-3).fit(X_dev[err_full], y_dev[err_full])
         mask_spec = err_prob_test >= tau_spec
         pred_spec = np.where(mask_spec, spec_full.predict(X_test), pred1_test)
         rows.append(eval_row(track, model, seed, "err_specialist", pred_spec, y_test, pred1_test, seen_test, tau_spec, det_auc, mask_spec))
         preds_store[(track, model, seed, "err_specialist")] = pred_spec
 
         w_full = np.where(err_full, 3.0, 1.0)
-        w_clf_full = LogisticRegression(C=1.0, max_iter=500).fit(X_dev, y_dev, sample_weight=w_full)
+        w_clf_full = LogisticRegression(C=1.0, max_iter=60, tol=5e-3).fit(X_dev, y_dev, sample_weight=w_full)
         mask_w = err_prob_test >= tau_w
         pred_w = np.where(mask_w, w_clf_full.predict(X_test), pred1_test)
         rows.append(eval_row(track, model, seed, "err_weighted", pred_w, y_test, pred1_test, seen_test, tau_w, det_auc, mask_w))
@@ -226,7 +226,7 @@ for track, pdir, model in MODELS:
 
         print(f"{track}:{model} s{seed} | raw={rows[-5]['ext_acc']:.4f} calib={rows[-4]['ext_acc']:.4f} "
               f"spec={rows[-2]['ext_acc']:.4f} (net+{rows[-2]['net_gain']}) | "
-              f"weighted={rows[-1]['ext_acc']:.4f} (net+{rows[-1]['net_gain']})")
+              f"weighted={rows[-1]['ext_acc']:.4f} (net+{rows[-1]['net_gain']})", flush=True)
 
 R = pd.DataFrame(rows)
 R.to_csv(OUT / "per_run.csv", index=False)
