@@ -95,7 +95,8 @@ def paired(a, b, metric="acc_after"):
 
 sel = ROOT / "data" / "ablation_run" / "results" / "proposed_selection.json"
 props = [("ft", json.load(open(sel))["proposed_ft"])] if sel.exists() else []
-props += [(t, m) for t, m in R[["track", "model"]].drop_duplicates().itertuples(index=False) if t == "dom"][:0]   # filled after the hate-encoder run
+dsel = ROOT / "data" / "domain_run" / "results" / "proposed_selection.json"   # hate-encoder run, chosen on validation
+if dsel.exists() and (R.track == "dom").any(): props.append(("dom", json.load(open(dsel))["proposed"]))
 P = []
 for pt, pm in props:
     for (t, m) in R[["track", "model"]].drop_duplicates().itertuples(index=False):
