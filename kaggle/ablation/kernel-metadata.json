@@ -1,0 +1,17 @@
+{
+  "id": "muhammadfaizanrizwan/emotion-aware-ablation",
+  "title": "emotion-aware-ablation",
+  "code_file": "emotion_aware_ablation.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "dataset_sources": [],
+  "competition_sources": [],
+  "kernel_sources": [
+    "muhammadfaizanrizwan/reproduce-musembi2026"
+  ],
+  "model_sources": []
+}
