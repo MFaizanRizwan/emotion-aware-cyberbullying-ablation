@@ -81,7 +81,7 @@ online source, and use the base paper's description of it.
 
 | Category | Code |
 |---|---|
-| **A. Base paper** | repository `cyberbullying-research`: `notebooks/reproduce_base/` (Kaggle `reproduce-musembi2026`); the gap investigation in `notebooks/investigate_gap/` |
+| **A. Base paper** | repository `cyberbullying-research`: `notebooks/reproduce_base/` (Kaggle `reproduce-musembi2026`); gap investigation results in `results/investigate_gap/` (Kaggle run `cb-gap-investigation`) |
 | **B. Baselines** | this repository: `kaggle/ablation/build_notebook.py`, Section "Baselines" (TF-IDF+SVM, TF-IDF+BERT+XGBoost, BERT, DeBERTa-v3, RoBERTa+BiLSTM, RoBERTa FT) |
 | **C. Proposed solution** | `kaggle/domain/build_notebook.py` (hate encoder + heads), `scripts/external_calibration.py`, `scripts/ensemble.py` (final pipeline + controls) |
 | Ablation and analysis | `kaggle/ablation/build_notebook.py` (V1–V7, IG, occlusion, audit export), `scripts/sentiment_gate.py`, `scripts/make_paper_figures.py`, `scripts/audit_kappa.py` |
